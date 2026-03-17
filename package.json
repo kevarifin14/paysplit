@@ -1,0 +1,12 @@
+{
+  "name": "paysplit",
+  "version": "1.0.0",
+  "description": "Split a payment across multiple wallets in one command",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["moonpay", "split", "payment", "solana"],
+  "author": "Kevin Arifin",
+  "license": "MIT"
+}
